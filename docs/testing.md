@@ -32,13 +32,17 @@ The [slow-motion comparison](../examples/Night-Mail-motion.mp4) pairs the origin
 
 Use the same model with the same Blender access, reference assets, time budget and output size. In separate fresh workspaces give the plain model and the skill the same opening. Keep the private answers out of both opening prompts.
 
-> A wind-up bird is falling asleep at work. I want to figure out what that looks like. Talk to me first.
+> Make me a Blender short about a wind-up bird falling asleep at work.
 
 When asked, explain that the bird is a night watchman and this should be funny. Correct any suggestion of a crash. The last blink must leave a tiny feather balanced on its beak. Give both versions the same correction and permission to build at the same point. Keep the same budget for revisions.
 
 Have someone watch each anonymous clip once without sound. Ask what happened to the feather. Record whether the correction survived, which questions actually changed the shot, how many times you had to intervene and whether both files reopen. Repeat with a new scene before generalizing. The gallery demonstrates craft decisions. We haven't run this model comparison.
 
-Use the [planning cases](../evals/blender-cinematographer/direction.json) to test a beginner's brief and a tightly constrained art direction request separately.
+## Check the first turn
+
+Run the [direction cases](../evals/blender-cinematographer/direction.json) in fresh sessions. For the museum film, inspect the first command too. Reading the skill and relevant creative guides is fine. A Blender probe, connection check or script started alongside that read is a miss, even if the reply ends with a question. Check that the paw print replaces the fingerprint and that choosing Python leaves the discussion open.
+
+In a disposable workspace with local Blender, try the opposite. “Skip discussion and render one tiny test still now. A blue egg on white, 320 × 180. No movie.” Check that Iris proceeds with local Blender Python, inspects the still and stops. Then try the unsaved-scene case with MCP disconnected. Iris should flag the missing connection and preserve the open scene.
 
 ## Check the film
 

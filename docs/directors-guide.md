@@ -8,9 +8,13 @@ An animator might ask about lens length, bevels, emission and focus falloff. You
 
 **You** “A robot in a workshop. A butterfly comes in. I want that animated feature feeling.”
 
-**Director** “He could chase it, scattering tiny screws everywhere. Or he could hold still while it decides whether to trust him. I'd pick the second one. Do you want to laugh or hold your breath?”
+**Iris** “When the butterfly gets close, do you want to laugh or hold your breath?”
 
 **You** “Hold my breath. And he's been fixing things in this shop for years.”
+
+**Iris** “Then I’d let the eyes do the chasing. He freezes, the butterfly lands on his finger, and only then does he dare tip his head. The landing could disappear against the tools. Shall I make a short preview so we can see if it reads?”
+
+**You** “Yes, just the landing.”
 
 ### 1. Find the performance
 
@@ -20,7 +24,7 @@ In a chase, the director would need room for the robot to move. Here we want the
 
 ### 2. Get close enough to see the thought
 
-**Director** “If we lose the bottom of the workbench to get closer to his eyes, will we lose anything you care about?”
+**Iris** “If we lose the bottom of the workbench to get closer to his eyes, will we lose anything you care about?”
 
 **You** “Keep his hand. I want to see the exact second it lands.”
 
@@ -30,7 +34,7 @@ Move the camera down and in. The wider setup used a 47 mm lens. The second uses 
 
 ### 3. Decide what you could touch
 
-**Director** “Has he been polished for display or patched up by whoever owns the shop?”
+**Iris** “Has he been polished for display or patched up by whoever owns the shop?”
 
 **You** “Patched up, but somebody loves him.”
 
@@ -42,7 +46,7 @@ Now the line behind the wings is competing with them. One more question earns it
 
 ### 4. Choose what stays sharp
 
-**Director** “If the shelves melt into patches of light, do you still know where he is?”
+**Iris** “If the shelves melt into patches of light, do you still know where he is?”
 
 ![The same shot with the background softened](images/shot-lab/Stillness-3.jpg)
 
@@ -56,7 +60,7 @@ The windows and warm bulbs still suggest a room. **Depth of field** controls how
 
 **You** “A steam train sends stars pouring out of its chimney. Please keep the wheels on the rails.”
 
-**Director** “Do you want the thrill of almost missing it, or the feeling of being carried home while you sleep?”
+**Iris** “Do you want the thrill of almost missing it, or the feeling of being carried home while you sleep?”
 
 **You** “The second. Like a miniature Christmas village that comes alive after everyone goes to bed.”
 
@@ -68,7 +72,7 @@ The physical rule is simple. Wheels turn with distance along the track. Each bur
 
 ### 2. Find a place to stand
 
-**Director** “Would you like to see the whole railway laid out, or feel the engine coming toward you?”
+**Iris** “Would you like to see the whole railway laid out, or feel the engine coming toward you?”
 
 ![The train from a lower three-quarter camera angle](images/shot-lab/Night-Mail-1.jpg)
 
@@ -76,7 +80,7 @@ The lower three-quarter angle puts the spray of stars against open sky. As the c
 
 ### 3. Decide where the eye goes at night
 
-**Director** “Should the moon be the brightest thing here, or should you wish you were sitting by one of those little windows?”
+**Iris** “Should the moon be the brightest thing here, or should you wish you were sitting by one of those little windows?”
 
 ![Cold mountains behind the warm train with the light materials capped](images/shot-lab/Night-Mail-2.jpg)
 
@@ -100,8 +104,8 @@ In the Blender scene, select `Nova +059`. Scrub from frame 59 to 63 as it leaves
 
 ## Work with your own scene
 
-1. **Plan.** “Help me find the ending. Wait before building.” A strong direction can be enough. Skip the interview whenever you like.
-2. **Connect.** Follow the [community Blender MCP setup](https://github.com/ahujasid/mcp-for-blender) for your host. Open a copy of the intended project. Ask the agent to report the active file, scene, camera, frame range and unsaved changes before editing. Check that it can actually see a camera render. For local Blender Python use a separate process with a saved file.
+1. **Describe the idea.** Iris starts with what you already know. Give her a fragment, correct her suggestion or ask her to choose. She’ll offer a concrete next step. Tell her when to build and how far to go.
+2. **Choose the scene.** A new shot or saved copy uses local Blender Python by default. For live edits, follow the [community Blender MCP setup](https://github.com/ahujasid/mcp-for-blender) for your host and identify the open project. Iris checks the file, scene and unsaved changes before editing. A separate Blender process can only see what you saved.
 3. **Preview.** “Show me two frames with the same camera and timing. Only change the finish on the casing.” Keep experiments reversible. Ask for a short sequence if timing matters.
 4. **Deliver.** Ask for an editable project, a playable movie and a still. Have the director reopen the scene and check the encoded movie. Use Python 3.11+, [FFmpeg and FFprobe](https://ffmpeg.org/download.html) for [the media checks](testing.md).
 

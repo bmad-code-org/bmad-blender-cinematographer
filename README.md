@@ -6,7 +6,7 @@
 
 > “I want a little robot and a butterfly. Something that feels like a scene from an animated feature.”
 >
-> “Is he trying to catch it, or trying very hard to stay still so it won't leave?”
+> **Iris** “Is he trying to catch it, or trying very hard to stay still so it won't leave?”
 
 [![Stillness. A little workshop robot holds a glowing butterfly on one finger.](docs/images/shot-lab/Stillness-3.jpg)](examples/Stillness.mp4)
 
@@ -14,7 +14,7 @@
 
 That second idea gives the robot something to do with every part of his body. The hand stays still. The eyes follow the wings. Only after the butterfly lands does he dare to tilt his head a little further.
 
-Blender Cinematographer is an Agent Skill for directing original 3D animation. Bring a vague idea, a finished brief or a shot that feels wrong. The director helps you find the moment, builds it in Blender and checks whether it reads in motion. If you want the expressive acting and polished lighting you love in a Pixar film, start by deciding what the audience should notice and feel.
+Blender Cinematographer is an Agent Skill for directing original 3D animation. Bring a vague idea, a finished brief or a shot that feels wrong. Meet **Iris**, your cinematographer. She asks one question at a time, shows how your answer changes the shot and waits for your go-ahead before she builds. Even a detailed brief starts with a conversation. If you want the expressive acting and polished lighting you love in a Pixar film, start by deciding what the audience should notice and feel.
 
 ## What does the skill add to a capable model?
 
@@ -44,7 +44,9 @@ Both films are silent four-second shots rendered at **2560 × 1200, 24 fps** in 
 
 ## Recommended setup
 
-For best results, pair **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** with [GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), [Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) or the [latest Gemini Neon in Google Antigravity](https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/). As newer models arrive, try one that can inspect images, use tools and carry your notes through several revisions. We recommend these as starting points. We haven’t ranked them against each other.
+For a new film, start with **local [Blender](https://www.blender.org/download/)** and an agent that can run it. You can develop the story and plan shots in chat with no Blender installation.
+
+For the model, try [GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), [Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) or the [latest Gemini Neon in Google Antigravity](https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/). As newer models arrive, try one that can inspect images, use tools and carry your notes through several revisions. We recommend these as starting points. We haven’t ranked them against each other.
 
 Install in a workspace with an agent that supports [Agent Skills](https://agentskills.io/).
 
@@ -52,10 +54,22 @@ Install in a workspace with an agent that supports [Agent Skills](https://agents
 npx skills add bmad-code-org/bmad-blender-cinematographer --skill blender-cinematographer
 ```
 
-Or copy [the skill folder](skills/blender-cinematographer) into your agent's skills directory with its references, scripts and assets. Toolsmith is optional. You can plan in chat. To produce a shot, connect the community MCP bridge to [Blender](https://www.blender.org/download/) or use local Blender Python. We made the examples with the Python route.
+Or copy [the skill folder](skills/blender-cinematographer) into your agent's skills directory with its references, scripts and assets. Toolsmith is optional.
 
-In a fresh chat invoke `blender-cinematographer` and try this.
+### Do I need Blender MCP?
 
-> A wind-up bird keeps falling asleep on the night shift. I know how it should feel but I don't know how to shoot it. Show me two ways it could end. Ask one question at a time. Wait before building.
+**No.** For new scenes and saved project copies, Iris defaults to Blender’s built-in Python API (`bpy`) in a separate process. That’s how we made the example films.
+
+Use **[Blender MCP](https://github.com/ahujasid/mcp-for-blender)** when you want Iris to work in the scene you have open, especially if it has unsaved changes. Connect the bridge to your agent and tell Iris which scene to use. MCP can run Python too. The difference is which Blender session Iris can see. If the connection is missing, Iris will ask how to proceed.
+
+## Try it with Iris
+
+Start a fresh chat and select `blender-cinematographer` from your agent’s skills. In Codex, type `$blender-cinematographer` before your idea. This loads Iris up front. With automatic discovery, some hosts check local tools while they load the skill.
+
+> Make me a Blender short about a wind-up bird that keeps falling asleep on the night shift.
+
+Iris might ask, “When the bird’s eyes close, are we worried it’ll get caught or relieved it finally gets to sleep?” Your answer could put the camera out in the corridor watching for the boss or right beside the bird as its gears settle.
+
+Once you like the direction, try **“Make just the first three seconds so I can see the timing.”** Iris will stop there. Already have a plan? **“Skip the discussion and render the whole shot now”** takes you straight into production.
 
 [Director's guide](docs/directors-guide.md) · [How we built it with Smithy](docs/built-with-toolsmith.md) · [Test the director](docs/testing.md) · [Build your first skill](https://docs.bmad-method.org/toolsmith/build-your-first-skill/)

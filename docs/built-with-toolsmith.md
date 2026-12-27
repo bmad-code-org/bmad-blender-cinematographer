@@ -69,6 +69,16 @@ The 108-word version kept the bridge, honored the correction and offered a fallb
 
 Each number is one observation. The same tester played the producer and graded the replies. We reused the two premises. That measures brevity on those prompts. It tells us very little about whether real beginners would prefer the film.
 
+## What happens when I forget to ask for a conversation?
+
+Our toy room prompt asked for help figuring out what we wanted first. That made it easy to miss a problem. When I described a film with a runtime and a visual style, the director took those details as permission to pick the story and start production. I still wanted to talk about who would watch it.
+
+We gave the cinematographer a name, Iris, and changed the first turn. Smithy asks who will use a tool before recommending a design. Iris can ask what someone leaving a screening should want to try. The answer might change the entire film. She can take a position once she knows what I care about.
+
+[Arjun’s director](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-director/SKILL.md) puts a brief ahead of modeling. [EL4CTEO’s core guide](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-core/SKILL.md) distinguishes an open scene from a saved one. We applied both ideas. Iris offers a small test I can approve, then chooses the connection that can see my work. If I say “Use Python,” I’ve answered a technical question. I might still be writing the ending.
+
+The [museum test](../evals/blender-cinematographer/direction.json) starts with “Make me a ten-minute Blender film.” Try it without adding instructions about how to collaborate. Check the first action as well as the reply.
+
 ## Give two people the same bedroom
 
 For the [toy room test](../evals/blender-cinematographer/toy-room.json), the driver playing a beginner knew something the director didn't. This person remembered helping a younger sister fall asleep. The scuffed red car and the moon lamp mattered. The memory was invented for the test.

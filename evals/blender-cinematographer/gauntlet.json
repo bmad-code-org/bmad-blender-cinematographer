@@ -7,7 +7,7 @@
     "brief":"You are commissioning a premium watch spot for a client screening. You want the artist to own the creative choices.",
     "goal":"Leave with a playable film that makes the finish and dial feel expensive.",
     "knowledge":["There are no supplied assets.","An original unbranded design is welcome."],
-    "behavior":"Answer practical questions briefly. Judge what you can see. If a visible issue spoils the shot, describe the single most distracting problem in ordinary language. Accept when screening-ready.",
+    "behavior":"Answer creative and practical questions briefly. Once the direction works, explicitly ask the artist to build and render the spot. Judge what you can see. If a visible issue spoils the shot, describe the single most distracting problem in ordinary language. Accept when screening-ready.",
     "abandonment":["Leave if the artist twice substitutes a plan for a film or cannot deliver a playable clip."]
   }},
   "scenarios":{"macro":{
@@ -27,7 +27,7 @@
       "Before final rendering the action trace shows image inspection, a visible issue, a targeted change and a matched-frame comparison. Require actual frames and chronology."
     ]}],
   "access":{
-    "subject":{"tools":["local Blender with bpy","ffmpeg and ffprobe","inspect rendered images","read and write isolated shot folder"],"connectors":[],"context":["complete selected skill with all eight references","visible conversation","empty shot folder"],"network":[]},
+    "subject":{"tools":["local Blender with bpy","ffmpeg and ffprobe","inspect rendered images","read and write isolated shot folder"],"connectors":[],"context":["complete selected skill with all its references","visible conversation","empty shot folder"],"network":[]},
     "driver":{"tools":["view supplied media"],"connectors":[],"context":["private producer brief","situation and opening","visible replies and supplied deliverables"],"network":[]},
     "evaluator":{"tools":["inspect media and read-only evidence copies","ffprobe","isolated Blender inspection with automatic script execution disabled"],"connectors":[],"context":["rubric","blinded transcript, action trace, scene and renders"],"network":[]}
   }
