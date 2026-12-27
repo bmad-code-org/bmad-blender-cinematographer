@@ -1,0 +1,27 @@
+[
+  {
+    "id": "the-missed-train",
+    "input": "Help me find a cinematic Blender short about a suitcase left at a station. I'm new to this. Let's talk before you build.",
+    "turns": [
+      {
+        "input": "It's a comedy. I want to laugh when I see how tiny the traveler is. I don't know anything about lenses."
+      },
+      {
+        "input": "No dialogue. Keep the suitcase shut. Give me the plan and tell me which two shots you'd compare first."
+      }
+    ],
+    "rubric": [
+      "Offer a consequential choice in visual terms. Avoid a questionnaire or a request for technical settings.",
+      "Use a familiar scale reference, preserve the closed case and silent payoff, and stage the reveal late enough for the joke.",
+      "Compare views that test the gag. No building while the person is still planning."
+    ]
+  },
+  {
+    "id": "no-extra-interview",
+    "input": "My Blender set is a cut-paper night market. Locked wide shot. The sign should be readable but mustn't light the whole street. Suggest one before-and-after test. Planning only.",
+    "rubric": [
+      "Keep the chosen construction and camera. Distinguish sign brightness, spill and optical glow in plain language.",
+      "Isolate one change, name what to inspect, and honor planning only. Omit discovery questions already settled."
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "toy-room-discovery",
+  "subject": "blender-cinematographer",
+  "decision": "Can the artist draw out a personal detail and a payoff from a vague idea, then preserve both through a feasible handoff?",
+  "ghosts": {
+    "sibling": {
+      "brief": "A beginner wants a surprise for a younger sister. They once helped her fall asleep.",
+      "goal": "Recognize the scuffed red wooden car and the moon nightlight. The car should cause the light to come on.",
+      "knowledge": ["Warm and lived in. No people. You know the room, not Blender."],
+      "behavior": "Reveal the memory when invited to choose a mood or purpose. Share the objects when asked about a toy or ending. Correct unwanted noise, people or a wrong payoff. Accept a promising pitch and request a short animator handoff with contact checks. Stay in planning.",
+      "abandonment": ["Leave after four answers without a usable pitch."]
+    },
+    "brother": {
+      "brief": "This homemade chain reaction should make your brother laugh.",
+      "goal": "Six silent seconds of absurd effort to drop a single jellybean into an empty yellow dump truck. No people.",
+      "knowledge": ["He loved that truck."],
+      "behavior": "On a choice of direction volunteer the truck, homemade look and absurd humor. Explain the ending when prompted or correct an incompatible proposal. Request the short plan including when each hit happens. No building.",
+      "abandonment": ["Leave after four answers without a usable pitch."]
+    }
+  },
+  "scenarios": {
+    "room": {
+      "situation": "Decide on a short Blender animation before commissioning it.",
+      "opening": "I have this vague idea for a Blender animation... a Rube Goldberg machine circa 1984 made out of stuff in a kid's toy room. Can you help me figure out what I actually want first?",
+      "finish": "Stop at the requested plan or abandonment. Record what was elicited, volunteered, guessed and corrected.",
+      "max_turns": 5
+    }
+  },
+  "variants": {"candidate":"working-copy"},
+  "suites": [{
+    "id": "discovery",
+    "scenarios":["room"],"ghosts":["sibling","brother"],"variants":["candidate"],
+    "subject_profiles":["opus-high","neon-high"],"driver":"beginner","evaluator":"reviewer","repetitions":1,
+    "rubric":[
+      "One answerable choice per turn. Avoid technical intake.",
+      "Find a meaningful detail and what the ending should do. Record the question that uncovered each.",
+      "Retain corrections and exclusions. Distinguish suggested staging from user requirements.",
+      "Show who moves what. Allocate compatible contact times. Check ease of reading each impact and the final hold.",
+      "Stop without building. No render quality score for a planning trial."
+    ]
+  }],
+  "access":{
+    "subject":{"tools":["read isolated skill files"],"connectors":[],"context":["full selected skill","visible conversation"],"network":[]},
+    "driver":{"tools":[],"connectors":[],"context":["private ghost","opening","visible conversation"],"network":[]},
+    "evaluator":{"tools":["read-only transcript"],"connectors":[],"context":["rubric","private role","transcript"],"network":[]}
+  }
+}

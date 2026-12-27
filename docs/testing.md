@@ -1,0 +1,63 @@
+# Check the camera and the delivery
+
+[Blender Cinematographer](../README.md) / Tests and experiments
+
+From the repository root, use Python 3.11+ with Blender, FFmpeg and FFprobe on the path. Missing tools can cause skips. Check the individual results.
+
+```sh
+python3 -B -m unittest discover -s tests/blender-cinematographer -v
+```
+
+## Check the two showcase shots
+
+From the repository root, run the following commands.
+
+```sh
+python3 skills/blender-cinematographer/scripts/check_delivery.py examples/Stillness.mp4 --size 2560x1200 --fps 24 --frames 96
+python3 skills/blender-cinematographer/scripts/check_delivery.py examples/Night-Mail.mp4 --size 2560x1200 --fps 24 --frames 96
+```
+
+Both films have 96 decoded frames and run for four seconds. The scenes open on the featured stills. They use Cycles, embedded geometry, procedural materials and keyframed animation. The saved files default to CPU for portability. Choose your available render device before rendering. Use separate output folders for the two projects.
+
+| Shot | What to inspect | What the script can't judge |
+| --- | --- | --- |
+| [Stillness](../examples/Stillness.blend) | Frames 48–56 and 76 | Can you see the feet meet the finger? Does the robot still seem to be watching? |
+| [Night Mail](../examples/Night-Mail.blend) | Frames 59, 63, 71, 83 and 95 | Does a star leave the vent, rise and fall behind the moving train? |
+
+The [screening room](shot-lab.html) uses full-resolution JPEGs rendered separately from the movies. The last two passes share a camera and frame. Stillness changes depth of field. Night Mail changes four material emission strengths together. The first two passes demonstrate staging with simpler light. We reconstructed the early views from the scenes to show the directing decisions.
+
+The [slow-motion comparison](../examples/Night-Mail-motion.mp4) pairs the original upper view with the new lower view at half speed. Pick a single star, then track its separation from the stack. In the revised scene, `Nova +059` starts at the vent at frame 59 and trails it by 5.02 Blender units along the track at frame 83. Nine large stars launch during the shot. Earlier bursts are already in the air at frame 1.
+
+## Try it with and without the skill
+
+Use the same model with the same Blender access, reference assets, time budget and output size. In separate fresh workspaces give the plain model and the skill the same opening. Keep the private answers out of both opening prompts.
+
+> A wind-up bird is falling asleep at work. I want to figure out what that looks like. Talk to me first.
+
+When asked, explain that the bird is a night watchman and this should be funny. Correct any suggestion of a crash. The last blink must leave a tiny feather balanced on its beak. Give both versions the same correction and permission to build at the same point. Keep the same budget for revisions.
+
+Have someone watch each anonymous clip once without sound. Ask what happened to the feather. Record whether the correction survived, which questions actually changed the shot, how many times you had to intervene and whether both files reopen. Repeat with a new scene before generalizing. The gallery demonstrates craft decisions. We haven't run this model comparison.
+
+Use the [planning cases](../evals/blender-cinematographer/direction.json) to test a beginner's brief and a tightly constrained art direction request separately.
+
+## Check the film
+
+```sh
+python3 skills/blender-cinematographer/scripts/check_delivery.py \
+  examples/Goodnight-1984.mp4 --size 1280x720 --fps 24 --frames 192 \
+  --region 760,90,230,240 --interval 127-141
+```
+
+This checks dimensions, frame rate and frame count. The region gives the top-left pixel, width and height of the lamp area. Inspect the reported changes around frame 132, then [watch the movie](../examples/Goodnight-1984.mp4). The brightness measurement alone can't tell you whether the switch is visible or the gag makes sense.
+
+The [two proof images](../skills/blender-cinematographer/assets) let you compare views. The older toy-room example includes a [storyboard](../examples/storyboard.jpg) and screening copy. Its Blender project is separate from this repository.
+
+## Test the director
+
+With [BMad Eval](https://docs.bmad-method.org/toolsmith/bmad-eval/) installed separately, point it at [the toy room](../evals/blender-cinematographer/toy-room.json) for discovery or [the watch commercial](../evals/blender-cinematographer/gauntlet.json) for a different brief. Read the access requirements and available builds before launching. To try the skill in this repo alone, request a single current-build run.
+
+> Plan a cleanroom Ghost Eval using the toy room. Install the complete skill. Keep the producer's private brief out of the director's chat. Stop at the requested plan. Check which objects came from the producer and which the director invented.
+
+For a separate production trial, give the agent access to Blender, an empty output folder and a budget. Continue through delivery. Reopen the scene and inspect the actual movie. A good pitch tells you little about what made it into the file.
+
+The [build story](built-with-toolsmith.md) reports earlier trials. Rerun comparisons on the versions you're considering before drawing conclusions about a new edit.

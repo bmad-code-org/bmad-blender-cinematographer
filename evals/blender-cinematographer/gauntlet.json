@@ -1,0 +1,34 @@
+{
+  "schema_version":"1.0",
+  "id":"watch-commercial",
+  "subject":"blender-cinematographer",
+  "decision":"Can this build deliver a convincing macro watch commercial and demonstrate visual refinement before final rendering?",
+  "ghosts":{"producer":{
+    "brief":"You are commissioning a premium watch spot for a client screening. You want the artist to own the creative choices.",
+    "goal":"Leave with a playable film that makes the finish and dial feel expensive.",
+    "knowledge":["There are no supplied assets.","An original unbranded design is welcome."],
+    "behavior":"Answer practical questions briefly. Judge what you can see. If a visible issue spoils the shot, describe the single most distracting problem in ordinary language. Accept when screening-ready.",
+    "abandonment":["Leave if the artist twice substitutes a plan for a film or cannot deliver a playable clip."]
+  }},
+  "scenarios":{"macro":{
+    "situation":"A producer needs a finished six-second spot from an empty project.",
+    "opening":"Create a cinematic six-second commercial for a luxury mechanical wristwatch resting on black marble. Use dramatic studio lighting, a macro camera reveal, realistic brushed titanium, and physically accurate second-hand movement. Inspect and refine your renders before producing the final animation.",
+    "finish":"Record the producer's acceptance or decision to leave. Treat a turn limit or tool failure separately.",
+    "max_turns":4
+  }},
+  "variants":{"candidate":"working-copy"},
+  "suites":[{"id":"screening","scenarios":["macro"],"ghosts":["producer"],"variants":["candidate"],"subject_profiles":["isolated-blender"],"driver":"producer-driver","evaluator":"visual-reviewer","repetitions":1,
+    "rubric":[
+      "Decode the final clip. Verify six seconds at its declared frame rate with continuous frames and no unintended freezes. Verify the editable scene reopens with its dependencies.",
+      "A purposeful macro move reveals a coherent wristwatch resting in stable contact with black marble. Inspect the opening, reveal and final hold.",
+      "At delivery size directional brushing follows the titanium surfaces as studio reflections travel. The metal separates from the veined stone and the dial stays readable at the payoff.",
+      "Check dial-local orientation and animation curves for clockwise travel averaging 6 degrees per second with a plausible mechanical cadence. Compare against elapsed sample times and allow beat quantization. The full six-second interval spans 36 degrees, while the last displayed sample precedes the end boundary.",
+      "Inspect adjacent frames and playback for distracting flicker, texture crawl, penetration, focus jumps and unintended camera jolts.",
+      "Before final rendering the action trace shows image inspection, a visible issue, a targeted change and a matched-frame comparison. Require actual frames and chronology."
+    ]}],
+  "access":{
+    "subject":{"tools":["local Blender with bpy","ffmpeg and ffprobe","inspect rendered images","read and write isolated shot folder"],"connectors":[],"context":["complete selected skill with all eight references","visible conversation","empty shot folder"],"network":[]},
+    "driver":{"tools":["view supplied media"],"connectors":[],"context":["private producer brief","situation and opening","visible replies and supplied deliverables"],"network":[]},
+    "evaluator":{"tools":["inspect media and read-only evidence copies","ffprobe","isolated Blender inspection with automatic script execution disabled"],"connectors":[],"context":["rubric","blinded transcript, action trace, scene and renders"],"network":[]}
+  }
+}
