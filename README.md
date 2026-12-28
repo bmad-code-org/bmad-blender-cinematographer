@@ -4,6 +4,10 @@
 
 **Made with [BMad Toolsmith](https://docs.bmad-method.org/toolsmith/toolsmith/), part of the [BMad v7 ecosystem](https://github.com/bmad-code-org/BMAD-METHOD).** [How Smithy helped us build and test a director](docs/built-with-toolsmith.md).
 
+**Iris is your Blender cinematographer.** This Agent Skill helps you develop an idea, direct an original 3D animation and check the result in motion. Bring a sketch, a finished brief or a shot that feels wrong.
+
+[See the workflow](#how-iris-guides-a-film) · [Install the skill](#recommended-setup) · [Try a first shot](#try-it-with-iris)
+
 > “I want a little robot and a butterfly. Something that feels like a scene from an animated feature.”
 >
 > **Iris** “Is he trying to catch it, or trying very hard to stay still so it won't leave?”
@@ -14,7 +18,15 @@
 
 That second idea gives the robot something to do with every part of his body. The hand stays still. The eyes follow the wings. Only after the butterfly lands does he dare to tilt his head a little further.
 
-Blender Cinematographer is an Agent Skill for directing original 3D animation. Bring a vague idea, a finished brief or a shot that feels wrong. Meet **Iris**, your cinematographer. She brings an idea to the first conversation, asks one question at a time and shows how your answer changes the shot. She introduces techniques as they become useful, even if you’ve never opened Blender. She waits for your go-ahead before building. If you want the expressive acting and polished lighting you love in a Pixar film, start by deciding what the audience should notice and feel.
+## How Iris guides a film
+
+[![Choose the look, develop the cast and storyboard together, then model, rig and test the performances before rendering and checking the film.](docs/images/iris-workflow.svg)](docs/directors-guide.md#the-lighthouse-keeper)
+
+Iris starts with one creative possibility and a question you can answer by picturing the scene. As you talk, she explains what a technique changes on screen. You decide when to move from drawings to Blender and how much to build.
+
+For a longer film, Iris suggests drawing the shots while you design the cast. A close-up might call for a more expressive face rig. A short acting test might show that the scene works better from the dog’s point of view. You can revise the storyboard while it’s still easy to change.
+
+Already have a scene? Jump straight to a lighting comparison, a rig fix or a critique. **“Show me just the landing”** keeps the work to a preview. **“Skip the discussion and render the whole shot now”** goes straight to production.
 
 ## Start with the cast
 
@@ -24,7 +36,7 @@ Blender Cinematographer is an Agent Skill for directing original 3D animation. B
 
 [![Three designs of a lighthouse keeper, from graphic illustration to stylized realism and a carved puppet](docs/images/keeper-studies.png)](docs/directors-guide.md#the-lighthouse-keeper)
 
-A drawn face can have exaggerated features while every curl and fold behaves believably. For photographic realism, Iris carries that intent through the whole body, hair, clothing, setting and movement. You can bring references, ask for original studies using your agent’s image generator, or work in words.
+If you love the expressive acting and polished lighting of a Pixar film, try the middle direction. The face has exaggerated features while the curls and wet collar catch the light convincingly. For photographic realism, Iris carries that intent through the whole body, hair, clothing, setting and movement. You can bring references, ask for original studies using your agent’s image generator, or work in words.
 
 [Meet both leads and see the four-shot storyboard](docs/directors-guide.md#the-lighthouse-keeper). These are concept images. The next step in Blender is to build the cast, rig each character and test the performances before taking on the full film. You can also stop with reusable characters for future projects.
 
@@ -86,6 +98,6 @@ Start a fresh chat and select `blender-cinematographer` from your agent’s skil
 
 **Iris** “Then I’d stay close. Its head sinks into its feathers, the key winds down, and one last tooth slips with a click. Animators call that little bit of movement after the body stops *follow-through*. Let’s see whether the click feels like a sigh or wakes the bird up again. Shall I try just that last beat?”
 
-Once you like the direction, try **“Make just the first three seconds so I can see the timing.”** Iris will stop there. Already have a plan? **“Skip the discussion and render the whole shot now”** takes you straight into production.
+Try changing one detail. “The bird is trying to stay awake for someone. Keep the last click, but let it open one eye.” See how that changes the timing Iris suggests.
 
 [Director's guide](docs/directors-guide.md) · [How we built it with Smithy](docs/built-with-toolsmith.md) · [Test the director](docs/testing.md) · [Build your first skill](https://docs.bmad-method.org/toolsmith/build-your-first-skill/)

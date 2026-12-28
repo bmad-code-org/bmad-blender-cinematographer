@@ -4,6 +4,20 @@
 
 An animator might ask about lens length, bevels, emission and focus falloff. You can make the important decisions by answering questions about the story. The lighthouse example uses generated concept art and illustrative dialogue. Stillness and Night Mail show actual Blender renders. Open any image at full size or try the [interactive comparisons](shot-lab.html) from a local copy of this repository.
 
+## How to work with Iris
+
+[![Iris guides visual development, casting and storyboards, modeling and rigging, a short performance test, and final delivery.](images/iris-workflow.svg)](images/iris-workflow.svg)
+
+For a character-led film, ask to see the work at three points. You can start at whichever one suits your project.
+
+| When | What to look for | Something to try saying |
+| --- | --- | --- |
+| [Designs and boards](#choose-what-feels-real) | Recognizable characters, a clear sequence and lighting that draws your eye to the right place. | “Keep the middle design. Show me the reveal from the dog’s height.” |
+| [First performance](#build-what-the-drawings-ask-for) | A readable expression and a body, costume and hair that move together. | “Try the same reach in both outfits. Stop after that test.” |
+| [Delivery](testing.md#check-the-film) | A movie that plays as intended and an editable scene that reopens. | “Keep the quieter take. Finish the sequence and check the exported movie.” |
+
+You can also request a timed edit of the drawings to check pacing before committing to a full 3D sequence. Iris will keep the work to the scope you approve.
+
 ## The lighthouse keeper
 
 The keeper has spent years waiting for a ship. Her dog sees the light first. That small lead in timing affects the design of both characters and the order of four shots.
