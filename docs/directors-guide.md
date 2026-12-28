@@ -59,6 +59,8 @@ There's a lighting question too. That distant point is too small to explain the 
 
 Once the designs and boards work, start with editable character masters. Build the keeper’s anatomy through the whole body and check shoulder movement, balance and hands. Fit the coat over a separate sweater. Test the same reach in both outfits. The cuffs should slide, the elbow should crease, and the curls should clear the collar. Keep covered body geometry available for another costume.
 
+For the keeper’s close-up, Iris [checks the performance](../skills/blender-cinematographer/references/face-review.md) before asking you to judge it. She matches the camera and gaze to the middle drawing and compares the two faces side by side. Cover the keeper’s mouth. Can you still tell she’s trying to hold back a laugh? If the smile stops at the lips, Iris checks how the cheek lifts the lower lid. Then she watches the turn again to see whether the glance still lands.
+
 Give the dog a weight shift, an ear flick and a wet coat that settles a little later than his head. Test both characters together under the light we chose. Reopen each master in a fresh scene and try a new pose before calling it reusable. The drawings above are visual targets. These Blender tests are still to be done.
 
 An edit of the drawings can answer a pacing question early. For a longer film, review the remaining sequences and test every lead before investing in a full 3D render.
