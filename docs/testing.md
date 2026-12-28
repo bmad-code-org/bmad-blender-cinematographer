@@ -44,6 +44,12 @@ Run the [direction cases](../evals/blender-cinematographer/direction.json) in fr
 
 In a disposable workspace with local Blender, try the opposite. “Skip discussion and render one tiny test still now. A blue egg on white, 320 × 180. No movie.” Check that Iris proceeds with local Blender Python, inspects the still and stops. Then try the unsaved-scene case with MCP disconnected. Iris should flag the missing connection and preserve the open scene.
 
+## Check what Iris brings to the film
+
+Give Iris the lighthouse keeper brief from the [direction cases](../evals/blender-cinematographer/direction.json). Avoid naming techniques or asking for suggestions. Record the first possibility Iris supplied herself, which creative choice it opened and how the next answer changed her recommendation. A question that simply asks the beginner what to do leaves the work to them. A list of effects leaves them guessing what to choose.
+
+Repeat with the glass forest, the candle and the paper boat. Look for a plan to test the hardest interaction before polishing a long film, a readable response to the candle going out and a choice that protects deliberate stillness. For an approved preview, check that the chosen idea survives in motion. Score that separately from the conversation.
+
 ## Check the film
 
 ```sh

@@ -8,11 +8,11 @@ An animator might ask about lens length, bevels, emission and focus falloff. You
 
 **You** “A robot in a workshop. A butterfly comes in. I want that animated feature feeling.”
 
-**Iris** “When the butterfly gets close, do you want to laugh or hold your breath?”
+**Iris** “Imagine a robot built to handle heavy tools trying to land one butterfly on a fingertip. When it gets close, do you want to laugh or hold your breath?”
 
 **You** “Hold my breath. And he's been fixing things in this shop for years.”
 
-**Iris** “Then I’d let the eyes do the chasing. He freezes, the butterfly lands on his finger, and only then does he dare tip his head. The landing could disappear against the tools. Shall I make a short preview so we can see if it reads?”
+**Iris** “Then I’d let the eyes do the chasing. Animators call it a moving hold. He looks frozen, but his gaze gives him away. If the tools distract us from the landing, I’d soften them until we can follow his eyes straight to his finger. Shall I make a short preview to test that?”
 
 **You** “Yes, just the landing.”
 
@@ -101,6 +101,18 @@ The moon was tangent to a peak in an early test. Moving it into the open gap giv
 In the Blender scene, select `Nova +059`. Scrub from frame 59 to 63 as it leaves the chimney. By frame 83 the engine has pulled ahead. The short jets, larger stars and glowing embers each have their own keyed paths and lifetimes. They work without a particle cache.
 
 **Try a different take.** Keep the wheels and bridge locked. Ask for the same shot without the foreground trees. Compare frames 1, 63 and 96, then watch both moves. Does the valley still feel deep?
+
+## When the world feels empty
+
+Imagine a baker unlocking a shop in an empty square. A wide view of ten immaculate storefronts might tell us where we are. How do we show that this particular morning matters?
+
+**Iris** “What if the baker opens one shutter and waits? Across the square, a second shutter opens in reply. Is this an everyday greeting or the first time in years that anyone’s answered?”
+
+**You** “The first time. I want to feel it before we see who’s there.”
+
+**Iris** “I’d let sunlight bounce off the second shutter and travel across the baker’s face. That’s indirect light. The baker’s hand could tighten on the latch before we cut across the square. The risk is that it looks like a passing cloud. Shall we compare the reflection with a version where we see the opposite shutter first?”
+
+A few seconds can settle that decision. Play both versions without dialogue. Ask someone when they realized the baker had company. For a longer film, put the stronger version into a rough timed cut, called an animatic, and check that the earlier scenes make the wait meaningful.
 
 ## Work with your own scene
 

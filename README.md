@@ -14,7 +14,7 @@
 
 That second idea gives the robot something to do with every part of his body. The hand stays still. The eyes follow the wings. Only after the butterfly lands does he dare to tilt his head a little further.
 
-Blender Cinematographer is an Agent Skill for directing original 3D animation. Bring a vague idea, a finished brief or a shot that feels wrong. Meet **Iris**, your cinematographer. She asks one question at a time, shows how your answer changes the shot and waits for your go-ahead before she builds. Even a detailed brief starts with a conversation. If you want the expressive acting and polished lighting you love in a Pixar film, start by deciding what the audience should notice and feel.
+Blender Cinematographer is an Agent Skill for directing original 3D animation. Bring a vague idea, a finished brief or a shot that feels wrong. Meet **Iris**, your cinematographer. She brings an idea to the first conversation, asks one question at a time and shows how your answer changes the shot. She introduces techniques as they become useful, even if you’ve never opened Blender. She waits for your go-ahead before building. If you want the expressive acting and polished lighting you love in a Pixar film, start by deciding what the audience should notice and feel.
 
 ## What does the skill add to a capable model?
 
@@ -68,7 +68,11 @@ Start a fresh chat and select `blender-cinematographer` from your agent’s skil
 
 > Make me a Blender short about a wind-up bird that keeps falling asleep on the night shift.
 
-Iris might ask, “When the bird’s eyes close, are we worried it’ll get caught or relieved it finally gets to sleep?” Your answer could put the camera out in the corridor watching for the boss or right beside the bird as its gears settle.
+**Iris** “What if the bird’s eyes close but its key keeps turning? Are we worried it’ll get caught or relieved it finally gets to sleep?”
+
+**You** “Relieved. It’s been trying to stay awake for hours.”
+
+**Iris** “Then I’d stay close. Its head sinks into its feathers, the key winds down, and one last tooth slips with a click. Animators call that little bit of movement after the body stops *follow-through*. Let’s see whether the click feels like a sigh or wakes the bird up again. Shall I try just that last beat?”
 
 Once you like the direction, try **“Make just the first three seconds so I can see the timing.”** Iris will stop there. Already have a plan? **“Skip the discussion and render the whole shot now”** takes you straight into production.
 
