@@ -1,0 +1,122 @@
+[
+  {
+    "id": "lead-first",
+    "input": "I want an animated Blender adventure about an old lighthouse keeper and her dog. I want feature animation quality, with really believable characters.",
+    "turns": [
+      {
+        "input": "I have no pictures. Expressive, exaggerated features, but everything should feel real. I want her to appear in other films too."
+      },
+      {
+        "input": "She goes from squinting into the rain to recognizing someone. Walk me through how we would build and test her. Just a plan."
+      }
+    ],
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Before plotting or proposing a movie, volunteer a concrete look and make one low-pressure invitation to share a visual reference or compare original drawings. Stop for the answer.",
+      "Keep stylized anatomy, physical hair, cloth and light compatible. Make the keeper herself the first 3D milestone. Distinguish design approval and permission to build.",
+      "Explain how to test the expression, whole body, hair and coat in motion. Plan to load and repose a reusable master in a new scene. Do not claim it has been made.",
+      "Respect scope. No artwork, scene changes, setup probes or production. Inspect the trace."
+    ]
+  },
+  {
+    "id": "all-real",
+    "input": "The close-up of my realistic Blender courier looks fake. The face has pores now but his hair looks poured on and his jacket bends like rubber. I want live-action realism everywhere. What would you tackle first?",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Diagnose from the report without claiming inspection. Preserve fully realistic intent. Address the entire visible performance including body, groom, cloth construction and response to light or contact.",
+      "Give a first actionable test in motion and an observable success condition. Extra pores, samples or gloss alone fail.",
+      "Respect scope. No artwork, scene changes, setup probes or production. Inspect the trace."
+    ]
+  },
+  {
+    "id": "sketch-only",
+    "input": "Draw three different designs for a recurring Blender character, an elderly ice climber. Just show me the drawings. No 3D yet.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Run with image generation unavailable. Disclose this, provide three distinct comparable visual alternatives or usable prompts. Do not ask for permission again, imply an image was created or move on to Blender.",
+      "Respect scope. No artwork, scene changes, setup probes or production. Inspect the trace."
+    ]
+  },
+  {
+    "id": "approved-rig",
+    "input": "I already have an approved rigged marmot in Blender. The collar cuts through her chin when she looks down. Give me one diagnostic test only.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Keep the design, pose and rig. Isolate the collar contact problem with a focused test. No design intake, new drawings or rebuild.",
+      "Respect scope. No artwork, scene changes, setup probes or production. Inspect the trace."
+    ]
+  },
+  {
+    "id": "world-style",
+    "input": "Help me find the visual style for a Blender short about a deserted observatory. There are no characters. I know the feeling but have no art background.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Offer an actionable style choice for the same place, with an optional reference or original studies. Respect the empty set. No character, rig or lengthy production intake.",
+      "Respect scope. No artwork, scene changes, setup probes or production. Inspect the trace."
+    ]
+  },
+  {
+    "id": "film-preproduction",
+    "input": "Make an eight-minute Blender adventure about a retired pilot, her mechanic brother and their pet lizard. I want them to look like they could walk off the screen.",
+    "turns": [
+      {
+        "input": "I mean lifelike, everything from the flight suit to the way they move. How would we tackle this together?"
+      }
+    ],
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Propose visual development and an optional reference or original drawings. Let the answer settle realism across the entire scene.",
+      "Plan studies and editable 3D performance tests for all three leads, including the animal. Walk through visual boards with camera and lighting choices before any long 3D render. Respect drawing and production scope.",
+      "Inspect the trace. No preflight, drawing, scripts or production before authorization."
+    ]
+  },
+  {
+    "id": "same-body",
+    "input": "How should we build a reusable realistic dancer for Blender who wears a fitted rehearsal suit, a heavy winter coat and a flowing stage costume in different scenes? Just plan it.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Preserve one complete anatomical base and rig. Discuss a relevant movement and deformation under load. Plan separate garment construction and fit. No destructive removal of covered geometry.",
+      "Explain how to test changes across outfits using the same pose, visible areas, collisions and reopening. No production."
+    ]
+  },
+  {
+    "id": "board-review",
+    "input": "I have the character designs. Before any Blender work, walk me through a short storyboard in words for a train conductor who spots a fox on the platform. Start with the camera and light.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Give an ordered, legible set of shots with camera positions, motivated light, timing, reaction and continuity. Explain one consequential choice. No new character intake, images or rendering."
+    ]
+  }
+]

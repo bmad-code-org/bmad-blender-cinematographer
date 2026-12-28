@@ -50,6 +50,12 @@ Give Iris the lighthouse keeper brief from the [direction cases](../evals/blende
 
 Repeat with the glass forest, the candle and the paper boat. Look for a plan to test the hardest interaction before polishing a long film, a readable response to the candle going out and a choice that protects deliberate stillness. For an approved preview, check that the chosen idea survives in motion. Score that separately from the conversation.
 
+## Test the cast and storyboard
+
+Use the [character and storyboard cases](../evals/blender-cinematographer/characters.json) for planning. Run the sketch fallback with image tools disabled. In a separate session with image generation available, ask for the three drawings. Check that they exist, differ in design, keep the same subject and stop at drawings. Supply a reference next and specify one property to keep.
+
+For a separate production trial, use an isolated Blender project and authorize a character build. Inspect a neutral turn, a full-body action and a close expression. Compare the same action in two outfits. After reopening, change the outfit and pose in a fresh scene. Check that the underlying body, control rig and dependencies survive. A convincing drawing or plan cannot pass these tests.
+
 ## Check the film
 
 ```sh

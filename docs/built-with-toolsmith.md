@@ -44,7 +44,7 @@ I wanted the person with the toy car to have one conversation with one director.
 
 I'd put the constraint in the wrong place. The person directing the film should have an easy way in. The agent building it still needs to know what to check when a wheel skips or a switch disappears behind a bumper.
 
-We wrote seven more guides and checked the files in the download against the source. [One skill](../skills/blender-cinematographer/SKILL.md) now loads its 15 guides and two scripts as needed. When we're talking about a childhood memory, the compositor can wait.
+We wrote seven more guides and checked the files in the download against the source. [One skill](../skills/blender-cinematographer/SKILL.md) now loads its guides and two scripts as needed. When we're talking about a childhood memory, the compositor can wait.
 
 ## How I'd use the old conversations today
 
@@ -135,7 +135,7 @@ We put the lesson back into the [director's instructions](../skills/blender-cine
 
 ## What I'd try with BMad Optimize next
 
-We haven't repeated the full conversation comparison on the expanded 15-guide skill. In a Toolsmith build with Optimize, I'd start with a smaller question.
+We haven't repeated the full conversation comparison on the current skill. In a Toolsmith build with Optimize, I'd start with a smaller question.
 
 > Work in copies. Compare today's skill with one that drops the personal-clue question. Give each version the same two private briefs. Judge whether the ending belongs to that person, whether corrections survive into the handoff and how many turns it costs. Reserve a new pair of briefs for confirmation. Show the diff and stop before applying it.
 

@@ -2,7 +2,52 @@
 
 [Blender Cinematographer](../README.md) / Director's guide
 
-An animator might ask about lens length, bevels, emission and focus falloff. You can make the important decisions by answering questions about the story. Below are two worked examples with illustrative dialogue. Every picture is a Blender render. Open any image at full size or try the [interactive comparisons](shot-lab.html) from a local copy of this repository.
+An animator might ask about lens length, bevels, emission and focus falloff. You can make the important decisions by answering questions about the story. The lighthouse example uses generated concept art and illustrative dialogue. Stillness and Night Mail show actual Blender renders. Open any image at full size or try the [interactive comparisons](shot-lab.html) from a local copy of this repository.
+
+## The lighthouse keeper
+
+The keeper has spent years waiting for a ship. Her dog sees the light first. That small lead in timing affects the design of both characters and the order of four shots.
+
+### Choose what feels real
+
+[![Three chest-up character drawings of the lighthouse keeper](images/keeper-studies.png)](images/keeper-studies.png)
+
+**Iris** “The painted version on the left tells us how she feels with one sharp eyebrow. The middle keeps the big eyes and lets us see the weight of a wet collar. On the right, I can imagine a thumb moving that little wooden chin. Which details should survive into the model?”
+
+**You** “The middle. Keep the curls and the crooked smile. Her dog is old, but his ears still work.”
+
+That gives us an acting test. The audience should recognize the instant she realizes what the dog heard. The rain can be convincing without changing the shape of her face.
+
+### Study both leads
+
+[![Full-length keeper and terrier together, with profile and expression studies for each](images/keeper-cast.png)](images/keeper-cast.png)
+
+Look at the difference between the terrier’s ears at rest and on alert. He needs to lift one independently, with a small delay in the softer tip. The keeper needs a squint that can soften into a smile without losing the shape of her cheeks. We can check their relative height and where each would have to look to meet the other’s eyes.
+
+These drawings still leave decisions open. Her hands are in her pockets. Before building a shot where she blows the whistle, I’d draw her grip and decide how the cord pulls against the coat. We also need the back of the coat and a clear side view of the dog standing.
+
+### Talk through the cuts
+
+[![Four storyboard panels showing a wide view, the dog's reaction, the distant light and the keeper's smile](images/keeper-storyboard.png)](images/keeper-storyboard.png)
+
+| Panel | View and light | What the viewer learns |
+| --- | --- | --- |
+| 1 · 3 seconds | A high wide view. Cold light spreads across the wet floor. | The pair share a long watch. Leave room on the right for the sea. |
+| 2 · 1 second | Cut to the dog's height. Catch a warm glint in one eye. | His ears move before she reacts. We know something has changed. |
+| 3 · 2 seconds | Look over her shoulder at a single amber point through the rain. | We see the signal and understand his attention. |
+| 4 · 2 seconds | Stay close as a warmer light travels across her cheek. | A lifted brow becomes a smile. Hold long enough to see recognition. |
+
+**Iris** “If we swap the last two panels, we’ll see her smile before we know why. Do you want us searching the sea with her, or searching her face for an answer?”
+
+There's a lighting question too. That distant point is too small to explain the strong light on her face. We could establish a rotating lamp in the room and time its sweep to her smile, or keep the portrait cool and let only the reflection in her eyes change. I’d compare those drawings before lighting the scene.
+
+### Build what the drawings ask for
+
+Once the designs and boards work, start with editable character masters. Build the keeper’s anatomy through the whole body and check shoulder movement, balance and hands. Fit the coat over a separate sweater. Test the same reach in both outfits. The cuffs should slide, the elbow should crease, and the curls should clear the collar. Keep covered body geometry available for another costume.
+
+Give the dog a weight shift, an ear flick and a wet coat that settles a little later than his head. Test both characters together under the light we chose. Reopen each master in a fresh scene and try a new pose before calling it reusable. The drawings above are visual targets. These Blender tests are still to be done.
+
+An edit of the drawings can answer a pacing question early. For a longer film, review the remaining sequences and test every lead before investing in a full 3D render.
 
 ## Stillness
 

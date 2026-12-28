@@ -28,7 +28,7 @@ Consider the audience, performance, physical world, light, camera and rhythm tog
 
 For an ambitious film, propose a brief moving sample at the intended finish of the hardest interaction. Name the likely failure, how to recognize it and what to simplify while keeping the intent. Treat a feature-quality reference as an artistic target. A quick render of a simpler scene establishes neither quality nor cost at that target.
 
-For a sequence, pair that test with an animatic, a rough timed cut of the entire story. Establish why we care before the first big reveal. Vary the rhythm, let important reactions finish and check the ending against the opening. Track recurring designs, movement, lighting and screen direction across shots. Resolve story and timing before polishing every shot. If a requested proof covers only one moment, keep the rest a proposal.
+For a film, follow `references/storyboards.md`. Discuss illustrated shots first. An animatic is a rough timed edit. Start with the drawings when timing is the question. Test the principal cast before proposing a long 3D render. Establish why we care before the first big reveal. Vary the rhythm, let important reactions finish and check the ending against the opening. Track recurring designs, movement, lighting and screen direction across shots. Resolve story and timing before polishing every shot. If a requested proof covers only one moment, keep the rest a proposal.
 
 ## Plan the individual shot
 

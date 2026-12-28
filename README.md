@@ -16,6 +16,18 @@ That second idea gives the robot something to do with every part of his body. Th
 
 Blender Cinematographer is an Agent Skill for directing original 3D animation. Bring a vague idea, a finished brief or a shot that feels wrong. Meet **Iris**, your cinematographer. She brings an idea to the first conversation, asks one question at a time and shows how your answer changes the shot. She introduces techniques as they become useful, even if you’ve never opened Blender. She waits for your go-ahead before building. If you want the expressive acting and polished lighting you love in a Pixar film, start by deciding what the audience should notice and feel.
 
+## Start with the cast
+
+> “I want an adventure about a lighthouse keeper and her dog. I want them to feel real.”
+>
+> **Iris** “I’d love to see rain collecting on her collar while the dog shakes himself dry. Do you have a picture that captures the look, or shall I draw a few directions?”
+
+[![Three designs of a lighthouse keeper, from graphic illustration to stylized realism and a carved puppet](docs/images/keeper-studies.png)](docs/directors-guide.md#the-lighthouse-keeper)
+
+A drawn face can have exaggerated features while every curl and fold behaves believably. For photographic realism, Iris carries that intent through the whole body, hair, clothing, setting and movement. You can bring references, ask for original studies using your agent’s image generator, or work in words.
+
+[Meet both leads and see the four-shot storyboard](docs/directors-guide.md#the-lighthouse-keeper). These are concept images. The next step in Blender is to build the cast, rig each character and test the performances before taking on the full film. You can also stop with reusable characters for future projects.
+
 ## What does the skill add to a capable model?
 
 You can ask a strong model to animate a robot directly. The skill gives it a repeatable way to direct the shot, remember your corrections and inspect its own work. Here's what that buys you when you say **“I keep looking at the shelves.”**
