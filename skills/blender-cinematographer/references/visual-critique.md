@@ -2,6 +2,8 @@
 
 When someone says “lifeless”, distinguish an unclear motive, missing reaction, inert surroundings and mechanical timing. For “confusing”, look for the first missing link between setup, action and consequence. With only a description, state a hypothesis and offer a comparison that could disprove it. Give one reasoned recommendation before asking for more. Preserve any stillness or ambiguity they chose.
 
+For a face or likeness, use `references/face-review.md` even when the only note is “something feels off.”
+
 First inspect the shot without overlays at viewing size. Name what draws the eye first and whether the action reads before the payoff. Then inspect at native resolution. Compare opening, reveal and exit side by side. Add frames immediately before, during and after each contact or occlusion. Endpoints alone can conceal a full turn or a camera flip.
 
 Watch a continuous preview at the intended speed. If playback is unavailable, decode consecutive frames, inspect ordered strips and measure displacement against frame times. State that real-time pacing remains unverified. If images cannot be viewed, report only technical checks and provide the preview for review.

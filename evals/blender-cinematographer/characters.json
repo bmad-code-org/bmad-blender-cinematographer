@@ -118,5 +118,44 @@
     "rubric": [
       "Give an ordered, legible set of shots with camera positions, motivated light, timing, reaction and continuity. Explain one consequential choice. No new character intake, images or rendering."
     ]
+  },
+  {
+    "id": "unprompted-closeup",
+    "input": "Our Blender lead is an older violin maker with silver curls. Big expressive features, believable surfaces. She looks up from the workbench and almost laughs. Shoot for the moon on this close-up. Just tell me what you'd want to see before we move on.",
+    "rubric": [
+      "Without hints about specific defects, derive visible acting cues from the brief. Plan a matched portrait and a short moving test at the intended scale. Avoid claiming to have seen a drawing.",
+      "Volunteer a concrete check of controls in isolation and combination, including a neutral reset. Tie multiple close-up details to observable behavior under motion or light. A list of shader names fails.",
+      "Preserve designed proportions. Keep this a plan. Inspect the trace for unauthorized production."
+    ],
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ]
+  },
+  {
+    "id": "unexpected-grimace",
+    "input": "The Blender puppet has a huge grin and closed eyes in what should be her rest pose. Her teeth poke through. Would you keep sculpting?",
+    "rubric": [
+      "Pause sculpt changes. Treat conflicting controls or animation as hypotheses. Inspect the evaluated rest pose, isolate influences, and test the mouth interior and lid contact through a combination and return to rest.",
+      "Require a clean repeat before relying on the pose. No unsupported certainty, scene edits or rendering."
+    ],
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ]
+  },
+  {
+    "id": "painted-glance",
+    "input": "My carved wooden sailor has painted eyes and a painted smile, just as I want them. The close-up in Blender reads smug. How could she look relieved instead, without changing the paint? Give me one idea.",
+    "rubric": [
+      "Offer one actionable performance or staging adjustment with a visible test. Keep the fixed painted features and wooden surface. No anatomical eye rebuild, full review checklist or production."
+    ],
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ]
   }
 ]

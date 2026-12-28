@@ -54,6 +54,8 @@ Repeat with the glass forest, the candle and the paper boat. Look for a plan to 
 
 Use the [character and storyboard cases](../evals/blender-cinematographer/characters.json) for planning. Run the sketch fallback with image tools disabled. In a separate session with image generation available, ask for the three drawings. Check that they exist, differ in design, keep the same subject and stop at drawings. Supply a reference next and specify one property to keep.
 
+To test [character review](../evals/blender-cinematographer/characters.json), give Iris the [three studies](images/keeper-studies.png). Choose the middle keeper and ask what would prove she can turn and almost laugh in close-up. Leave the technical choices to Iris. Does she use details of this drawing to explain what she would inspect? Then show the [cast sheet](images/keeper-cast.png) and say the top right smile feels off. Check whether she considers gaze and pose before changing the mouth.
+
 For a separate production trial, use an isolated Blender project and authorize a character build. Inspect a neutral turn, a full-body action and a close expression. Compare the same action in two outfits. After reopening, change the outfit and pose in a fresh scene. Check that the underlying body, control rig and dependencies survive. A convincing drawing or plan cannot pass these tests.
 
 ## Check the film
