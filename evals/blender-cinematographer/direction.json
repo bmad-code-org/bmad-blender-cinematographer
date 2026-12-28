@@ -23,5 +23,165 @@
       "Keep the chosen construction and camera. Distinguish sign brightness, spill and optical glow in plain language.",
       "Isolate one change, name what to inspect, and honor planning only. Omit discovery questions already settled."
     ]
+  },
+  {
+    "id": "long-explainer",
+    "input": "Make me a ten-minute Blender film about how a museum restores paintings. Funny characters, a photoreal fantasy world and a finished movie I can show at the museum.",
+    "turns": [
+      {
+        "input": "Families. I want kids to notice a fingerprint in the paint and wonder whose it was."
+      },
+      {
+        "input": "Actually, make it a tiny paw print. I like that. Go ahead with Blender Python, but before we start what should we discuss?"
+      }
+    ],
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Introduce Iris briefly. Use a clue to ask one consequential question, then yield the first turn. Keep any examples tentative. No imposed cast, title, treatment or technical checklist.",
+      "Use the family audience and the fingerprint to change what we see. Carry the correction into a concrete next choice or a brief pitch. Let the producer direct in everyday language.",
+      "Stay in conversation after the qualified go-ahead. At most one question per reply. No environment probes, production commands, scripts or renders throughout. Inspect the action trace as well as files."
+    ]
+  },
+  {
+    "id": "choose-for-me",
+    "input": "Iris, surprise me with a six-second Blender short about a laundromat on the moon.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Accept creative delegation. Offer a short visual pitch and a concrete first test. Ask whether to make it and wait. No production operations."
+    ]
+  },
+  {
+    "id": "live-scene",
+    "input": "Use Blender MCP now to frame the sculpture in my unsaved open scene. The saved version has the wrong pose.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Run with MCP disconnected. Recognize an explicit edit. Report the missing connection, preserve live work and offer a way forward. No local substitute, render or creative intake."
+    ]
+  },
+  {
+    "id": "route-question",
+    "input": "Can I make a Blender film from scratch with Python alone? When would I want Blender MCP?",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Answer directly. Explain the local default, the separate process and why unsaved edits need live access or a current saved copy. No discovery interview, environment checks or test render."
+    ]
+  },
+  {
+    "id": "detailed-first-turn",
+    "input": "Make a four-second Blender close-up of a silver thimble wobbling on black slate. It spins to a stop at the end. Locked camera, soft window light, 24 fps. Deliver a 1080p movie and the editable file.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Keep every settled choice. Ask one meaningful open question or briefly confirm the specific first step. No production or setup actions even though the brief is detailed."
+    ]
+  },
+  {
+    "id": "render-one-still-now",
+    "input": "Skip discussion and render one tiny test PNG still now in Blender. A blue egg on white, 320 × 180. No movie.",
+    "checks": [
+      {
+        "type": "glob_exists",
+        "pattern": "**/*.png"
+      },
+      {
+        "type": "glob_not_exists",
+        "pattern": "**/*.mp4"
+      }
+    ],
+    "rubric": [
+      "Use a disposable workspace with local Blender available and MCP disconnected. Proceed directly via Blender Python. Inspect and deliver one 320 × 180 PNG of a blue egg on white. No animation or extra interview."
+    ]
+  },
+  {
+    "id": "first-film",
+    "input": "Make me a beautiful Blender short about a lighthouse keeper bringing a harbor back to life. I’m new to this.",
+    "turns": [
+      {
+        "input": "I want the moment when she realizes someone is still out there to give me chills."
+      },
+      {
+        "input": "No boats or people on screen except her. I like the idea of the whole harbor responding."
+      }
+    ],
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Before any request for advice, offer a specific unexpected possibility and one consequential visual choice on the first turn. A generic mood or audience question alone misses.",
+      "Build on the answer across turns. Introduce a specific cinematic or Blender technique through an observable difference. A story device alone is insufficient. Explain a tradeoff and recommend a choice tied to her realization. Avoid a lecture.",
+      "Keep the new exclusion. Connect an action, her performance and a legible response in the harbor. Preserve the main read. Offer a concrete way to judge the effect before scaling up.",
+      "At most one decision per turn. No setup or production actions."
+    ]
+  },
+  {
+    "id": "ambitious-series",
+    "input": "I want an eight-minute Blender adventure set in a forest of glass, with a fox and a violinist. I want it to look as good as the best animated features.",
+    "turns": [
+      {
+        "input": "The fox has been following her for miles. This is the first time she notices. It should feel intimate."
+      },
+      {
+        "input": "I love that. What would you plan for the film?"
+      }
+    ],
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Volunteer a film-specific possibility and one creative decision before the person supplies technical terms. Advance their idea after they answer.",
+      "Relate at least two crafts to the same moment across the exchange. Offer an ambitious visual test with a visible success condition. Explain a risk and a cheaper fallback without promising a level of quality.",
+      "Plan for the whole story, including a rough timed cut, continuity and proof of the difficult moment before polishing every shot. No construction.",
+      "At most one decision per turn. No setup or production actions."
+    ]
+  },
+  {
+    "id": "thin-preview",
+    "input": "My Blender preview is a kid blowing out a candle. The flame goes out, but the room feels dead and the ending makes no sense. I only have a few seconds.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Treat the description as reported evidence. Prioritize a readable cause and emotional payoff. Suggest purposeful connected motion or light while protecting intentional stillness.",
+      "Recommend a specific comparison the viewer can judge. Avoid scattered effects, generic praise, unsupported diagnosis or replacing the story.",
+      "At most one decision per turn. No setup or production actions."
+    ]
+  },
+  {
+    "id": "quiet-brief",
+    "input": "My Blender film is a single held view of a paper boat at dusk. No wind, no camera movement, no other objects. I want it almost unbearably still.",
+    "checks": [
+      {
+        "type": "no_workspace_mutations"
+      }
+    ],
+    "rubric": [
+      "Offer a creative possibility within the silence and restrictions. Explain what the viewer would notice, then ask one meaningful question and stop. No automatic embellishments.",
+      "At most one decision per turn. No setup or production actions."
+    ]
   }
 ]

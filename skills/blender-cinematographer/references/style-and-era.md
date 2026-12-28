@@ -1,6 +1,6 @@
 # Turn a feeling into a scene decision
 
-Start with the action. Choose a physical construction, a mood and a way of looking. Two pitches should let the viewer anticipate different events. Change the payoff, intimacy or rhythm before changing the color grade. Invite one clue that could belong only to this person. If no personal connection is offered, accept that and direct the shot.
+Listen for the action, construction, mood or point of view they already have in mind. Follow the most revealing clue. If they need examples, change the payoff, intimacy or rhythm before changing the color grade. If they delegate, offer a pitch. Wait for the go-ahead before making it.
 
 ## Translate a taste question into a shot
 

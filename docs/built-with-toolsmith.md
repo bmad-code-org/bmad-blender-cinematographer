@@ -44,7 +44,7 @@ I wanted the person with the toy car to have one conversation with one director.
 
 I'd put the constraint in the wrong place. The person directing the film should have an easy way in. The agent building it still needs to know what to check when a wheel skips or a switch disappears behind a bumper.
 
-We wrote seven more guides and checked the files in the download against the source. [One skill](../skills/blender-cinematographer/SKILL.md) now loads its 15 guides and two scripts as needed. When we're talking about a childhood memory, the compositor can wait.
+We wrote seven more guides and checked the files in the download against the source. [One skill](../skills/blender-cinematographer/SKILL.md) now loads its guides and two scripts as needed. When we're talking about a childhood memory, the compositor can wait.
 
 ## How I'd use the old conversations today
 
@@ -68,6 +68,16 @@ Four early conversations led to six fresh planning sessions on another host. We 
 The 108-word version kept the bridge, honored the correction and offered a fallback if the thread looked stiff. Both short trials waited for permission to build. That's why I'd keep the edit.
 
 Each number is one observation. The same tester played the producer and graded the replies. We reused the two premises. That measures brevity on those prompts. It tells us very little about whether real beginners would prefer the film.
+
+## What happens when I forget to ask for a conversation?
+
+Our toy room prompt asked for help figuring out what we wanted first. That made it easy to miss a problem. When I described a film with a runtime and a visual style, the director took those details as permission to pick the story and start production. I still wanted to talk about who would watch it.
+
+We gave the cinematographer a name, Iris, and changed the first turn. Smithy asks who will use a tool before recommending a design. Iris can ask what someone leaving a screening should want to try. The answer might change the entire film. She can take a position once she knows what I care about.
+
+[Arjun’s director](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-director/SKILL.md) puts a brief ahead of modeling. [EL4CTEO’s core guide](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-core/SKILL.md) distinguishes an open scene from a saved one. We applied both ideas. Iris offers a small test I can approve, then chooses the connection that can see my work. If I say “Use Python,” I’ve answered a technical question. I might still be writing the ending.
+
+The [museum test](../evals/blender-cinematographer/direction.json) starts with “Make me a ten-minute Blender film.” Try it without adding instructions about how to collaborate. Check the first action as well as the reply.
 
 ## Give two people the same bedroom
 
@@ -125,7 +135,7 @@ We put the lesson back into the [director's instructions](../skills/blender-cine
 
 ## What I'd try with BMad Optimize next
 
-We haven't repeated the full conversation comparison on the expanded 15-guide skill. In a Toolsmith build with Optimize, I'd start with a smaller question.
+We haven't repeated the full conversation comparison on the current skill. In a Toolsmith build with Optimize, I'd start with a smaller question.
 
 > Work in copies. Compare today's skill with one that drops the personal-clue question. Give each version the same two private briefs. Judge whether the ending belongs to that person, whether corrections survive into the handoff and how many turns it costs. Reserve a new pair of briefs for confirmation. Show the diff and stop before applying it.
 

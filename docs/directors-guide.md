@@ -2,15 +2,78 @@
 
 [Blender Cinematographer](../README.md) / Director's guide
 
-An animator might ask about lens length, bevels, emission and focus falloff. You can make the important decisions by answering questions about the story. Below are two worked examples with illustrative dialogue. Every picture is a Blender render. Open any image at full size or try the [interactive comparisons](shot-lab.html) from a local copy of this repository.
+An animator might ask about lens length, bevels, emission and focus falloff. You can make the important decisions by answering questions about the story. The lighthouse example uses generated concept art and illustrative dialogue. Stillness and Night Mail show actual Blender renders. Open any image at full size or try the [interactive comparisons](shot-lab.html) from a local copy of this repository.
+
+## How to work with Iris
+
+[![Iris guides visual development, casting and storyboards, modeling and rigging, a short performance test, and final delivery.](images/iris-workflow.svg)](images/iris-workflow.svg)
+
+For a character-led film, ask to see the work at three points. You can start at whichever one suits your project.
+
+| When | What to look for | Something to try saying |
+| --- | --- | --- |
+| [Designs and boards](#choose-what-feels-real) | Recognizable characters, a clear sequence and lighting that draws your eye to the right place. | “Keep the middle design. Show me the reveal from the dog’s height.” |
+| [First performance](#build-what-the-drawings-ask-for) | A readable expression and a body, costume and hair that move together. | “Try the same reach in both outfits. Stop after that test.” |
+| [Delivery](testing.md#check-the-film) | A movie that plays as intended and an editable scene that reopens. | “Keep the quieter take. Finish the sequence and check the exported movie.” |
+
+You can also request a timed edit of the drawings to check pacing before committing to a full 3D sequence. Iris will keep the work to the scope you approve.
+
+## The lighthouse keeper
+
+The keeper has spent years waiting for a ship. Her dog sees the light first. That small lead in timing affects the design of both characters and the order of four shots.
+
+### Choose what feels real
+
+[![Three chest-up character drawings of the lighthouse keeper](images/keeper-studies.png)](images/keeper-studies.png)
+
+**Iris** “The painted version on the left tells us how she feels with one sharp eyebrow. The middle keeps the big eyes and lets us see the weight of a wet collar. On the right, I can imagine a thumb moving that little wooden chin. Which details should survive into the model?”
+
+**You** “The middle. Keep the curls and the crooked smile. Her dog is old, but his ears still work.”
+
+That gives us an acting test. The audience should recognize the instant she realizes what the dog heard. The rain can be convincing without changing the shape of her face.
+
+### Study both leads
+
+[![Full-length keeper and terrier together, with profile and expression studies for each](images/keeper-cast.png)](images/keeper-cast.png)
+
+Look at the difference between the terrier’s ears at rest and on alert. He needs to lift one independently, with a small delay in the softer tip. The keeper needs a squint that can soften into a smile without losing the shape of her cheeks. We can check their relative height and where each would have to look to meet the other’s eyes.
+
+These drawings still leave decisions open. Her hands are in her pockets. Before building a shot where she blows the whistle, I’d draw her grip and decide how the cord pulls against the coat. We also need the back of the coat and a clear side view of the dog standing.
+
+### Talk through the cuts
+
+[![Four storyboard panels showing a wide view, the dog's reaction, the distant light and the keeper's smile](images/keeper-storyboard.png)](images/keeper-storyboard.png)
+
+| Panel | View and light | What the viewer learns |
+| --- | --- | --- |
+| 1 · 3 seconds | A high wide view. Cold light spreads across the wet floor. | The pair share a long watch. Leave room on the right for the sea. |
+| 2 · 1 second | Cut to the dog's height. Catch a warm glint in one eye. | His ears move before she reacts. We know something has changed. |
+| 3 · 2 seconds | Look over her shoulder at a single amber point through the rain. | We see the signal and understand his attention. |
+| 4 · 2 seconds | Stay close as a warmer light travels across her cheek. | A lifted brow becomes a smile. Hold long enough to see recognition. |
+
+**Iris** “If we swap the last two panels, we’ll see her smile before we know why. Do you want us searching the sea with her, or searching her face for an answer?”
+
+There's a lighting question too. That distant point is too small to explain the strong light on her face. We could establish a rotating lamp in the room and time its sweep to her smile, or keep the portrait cool and let only the reflection in her eyes change. I’d compare those drawings before lighting the scene.
+
+### Build what the drawings ask for
+
+Once the designs and boards work, start with editable character masters. Build the keeper’s anatomy through the whole body and check shoulder movement, balance and hands. Fit the coat over a separate sweater. Test the same reach in both outfits. The cuffs should slide, the elbow should crease, and the curls should clear the collar. Keep covered body geometry available for another costume.
+
+Give the dog a weight shift, an ear flick and a wet coat that settles a little later than his head. Test both characters together under the light we chose. Reopen each master in a fresh scene and try a new pose before calling it reusable. The drawings above are visual targets. These Blender tests are still to be done.
+
+An edit of the drawings can answer a pacing question early. For a longer film, review the remaining sequences and test every lead before investing in a full 3D render.
 
 ## Stillness
 
 **You** “A robot in a workshop. A butterfly comes in. I want that animated feature feeling.”
 
-**Director** “He could chase it, scattering tiny screws everywhere. Or he could hold still while it decides whether to trust him. I'd pick the second one. Do you want to laugh or hold your breath?”
+**Iris** “Imagine a robot built to handle heavy tools trying to land one butterfly on a fingertip. When it gets close, do you want to laugh or hold your breath?”
 
 **You** “Hold my breath. And he's been fixing things in this shop for years.”
+
+**Iris** “Then I’d let the eyes do the chasing. Animators call it a moving hold. He looks frozen, but his gaze gives him away. If the tools distract us from the landing, I’d soften them until we can follow his eyes straight to his finger. Shall I make a short preview to test that?”
+
+**You** “Yes, just the landing.”
 
 ### 1. Find the performance
 
@@ -20,7 +83,7 @@ In a chase, the director would need room for the robot to move. Here we want the
 
 ### 2. Get close enough to see the thought
 
-**Director** “If we lose the bottom of the workbench to get closer to his eyes, will we lose anything you care about?”
+**Iris** “If we lose the bottom of the workbench to get closer to his eyes, will we lose anything you care about?”
 
 **You** “Keep his hand. I want to see the exact second it lands.”
 
@@ -30,7 +93,7 @@ Move the camera down and in. The wider setup used a 47 mm lens. The second uses 
 
 ### 3. Decide what you could touch
 
-**Director** “Has he been polished for display or patched up by whoever owns the shop?”
+**Iris** “Has he been polished for display or patched up by whoever owns the shop?”
 
 **You** “Patched up, but somebody loves him.”
 
@@ -42,7 +105,7 @@ Now the line behind the wings is competing with them. One more question earns it
 
 ### 4. Choose what stays sharp
 
-**Director** “If the shelves melt into patches of light, do you still know where he is?”
+**Iris** “If the shelves melt into patches of light, do you still know where he is?”
 
 ![The same shot with the background softened](images/shot-lab/Stillness-3.jpg)
 
@@ -56,7 +119,7 @@ The windows and warm bulbs still suggest a room. **Depth of field** controls how
 
 **You** “A steam train sends stars pouring out of its chimney. Please keep the wheels on the rails.”
 
-**Director** “Do you want the thrill of almost missing it, or the feeling of being carried home while you sleep?”
+**Iris** “Do you want the thrill of almost missing it, or the feeling of being carried home while you sleep?”
 
 **You** “The second. Like a miniature Christmas village that comes alive after everyone goes to bed.”
 
@@ -68,7 +131,7 @@ The physical rule is simple. Wheels turn with distance along the track. Each bur
 
 ### 2. Find a place to stand
 
-**Director** “Would you like to see the whole railway laid out, or feel the engine coming toward you?”
+**Iris** “Would you like to see the whole railway laid out, or feel the engine coming toward you?”
 
 ![The train from a lower three-quarter camera angle](images/shot-lab/Night-Mail-1.jpg)
 
@@ -76,7 +139,7 @@ The lower three-quarter angle puts the spray of stars against open sky. As the c
 
 ### 3. Decide where the eye goes at night
 
-**Director** “Should the moon be the brightest thing here, or should you wish you were sitting by one of those little windows?”
+**Iris** “Should the moon be the brightest thing here, or should you wish you were sitting by one of those little windows?”
 
 ![Cold mountains behind the warm train with the light materials capped](images/shot-lab/Night-Mail-2.jpg)
 
@@ -98,10 +161,22 @@ In the Blender scene, select `Nova +059`. Scrub from frame 59 to 63 as it leaves
 
 **Try a different take.** Keep the wheels and bridge locked. Ask for the same shot without the foreground trees. Compare frames 1, 63 and 96, then watch both moves. Does the valley still feel deep?
 
+## When the world feels empty
+
+Imagine a baker unlocking a shop in an empty square. A wide view of ten immaculate storefronts might tell us where we are. How do we show that this particular morning matters?
+
+**Iris** “What if the baker opens one shutter and waits? Across the square, a second shutter opens in reply. Is this an everyday greeting or the first time in years that anyone’s answered?”
+
+**You** “The first time. I want to feel it before we see who’s there.”
+
+**Iris** “I’d let sunlight bounce off the second shutter and travel across the baker’s face. That’s indirect light. The baker’s hand could tighten on the latch before we cut across the square. The risk is that it looks like a passing cloud. Shall we compare the reflection with a version where we see the opposite shutter first?”
+
+A few seconds can settle that decision. Play both versions without dialogue. Ask someone when they realized the baker had company. For a longer film, put the stronger version into a rough timed cut, called an animatic, and check that the earlier scenes make the wait meaningful.
+
 ## Work with your own scene
 
-1. **Plan.** “Help me find the ending. Wait before building.” A strong direction can be enough. Skip the interview whenever you like.
-2. **Connect.** Follow the [community Blender MCP setup](https://github.com/ahujasid/mcp-for-blender) for your host. Open a copy of the intended project. Ask the agent to report the active file, scene, camera, frame range and unsaved changes before editing. Check that it can actually see a camera render. For local Blender Python use a separate process with a saved file.
+1. **Describe the idea.** Iris starts with what you already know. Give her a fragment, correct her suggestion or ask her to choose. She’ll offer a concrete next step. Tell her when to build and how far to go.
+2. **Choose the scene.** A new shot or saved copy uses local Blender Python by default. For live edits, follow the [community Blender MCP setup](https://github.com/ahujasid/mcp-for-blender) for your host and identify the open project. Iris checks the file, scene and unsaved changes before editing. A separate Blender process can only see what you saved.
 3. **Preview.** “Show me two frames with the same camera and timing. Only change the finish on the casing.” Keep experiments reversible. Ask for a short sequence if timing matters.
 4. **Deliver.** Ask for an editable project, a playable movie and a still. Have the director reopen the scene and check the encoded movie. Use Python 3.11+, [FFmpeg and FFprobe](https://ffmpeg.org/download.html) for [the media checks](testing.md).
 
